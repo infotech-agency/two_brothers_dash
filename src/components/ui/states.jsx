@@ -16,7 +16,7 @@ export function ErrorBlock({ error, onRetry, className = '' }) {
     <div className={`py-8 text-center ${className}`} role="alert">
       <AlertTriangle size={22} className="mx-auto text-danger-500" />
       <p className="mx-auto mt-2 max-w-sm text-sm font-medium text-slate-700">
-        {network ? 'Cannot reach the Cooktech server' : error?.message || 'Something went wrong.'}
+        {network ? 'Cannot reach the 2 brother server' : error?.message || 'Something went wrong.'}
       </p>
       {network ? (
         <p className="mx-auto mt-1 max-w-sm text-xs text-slate-500">
